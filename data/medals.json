@@ -1,0 +1,293 @@
+{
+    "medalsList": {
+        "1": {
+            "icon": "<tg-emoji emoji-id=\"5348489461942468590\">💔</tg-emoji>",
+            "name": "medalBrokenHeart"
+        },
+        "2": {
+            "icon": "<tg-emoji emoji-id=\"5222148368955877900\">🔥</tg-emoji>",
+            "name": "medalPoorCheaf"
+        },
+        "3": {
+            "icon": "<tg-emoji emoji-id=\"6028226658543082010\">🔨</tg-emoji>",
+            "name": "medalBanHamer"
+        },
+        "4": {
+            "icon": "<tg-emoji emoji-id=\"5348404473129614535\">✅</tg-emoji>",
+            "name": "medalBotOwner"
+        },
+        "5": {
+            "icon": "<tg-emoji emoji-id=\"5228725956750894991\">💎</tg-emoji>",
+            "name": "medalDiamonds"
+        },
+        "6": {
+            "icon": "<tg-emoji emoji-id=\"5364028559130119804\">🍪</tg-emoji>",
+            "name": "medalCookies"
+        },
+        "7": {
+            "icon": "<tg-emoji emoji-id=5467584111877056662>🤩</tg-emoji><tg-emoji emoji-id=5350410291576342636>🌟</tg-emoji><tg-emoji emoji-id=5364042706752401781>👦</tg-emoji>",
+            "name": "medalWindows"
+        },
+        "8": {
+            "icon": "<tg-emoji emoji-id=\"5449789233441047128\">🌟</tg-emoji>",
+            "name": "medalBooba"
+        },
+        "9": {
+            "icon": "<tg-emoji emoji-id=\"5263006895353896908\">💙</tg-emoji>",
+            "name": "medalVk"
+        },
+        "10": {
+            "icon": "<tg-emoji emoji-id=\"5163712267992171162\">😀</tg-emoji>",
+            "name": "medalOlga"
+        },
+        "11": {
+            "icon": "<tg-emoji emoji-id=\"5427003371078856174\">😎</tg-emoji>",
+            "name": "medalPepegog"
+        },
+        "12": {
+            "icon": "<tg-emoji emoji-id=\"5427122947263345023\">🌟</tg-emoji>",
+            "name": "medalVildang"
+        },
+        "13": {
+            "icon": "<tg-emoji emoji-id=\"5449419466821618942\">😱</tg-emoji>",
+            "name": "medalSkelet"
+        },
+        "14": {
+            "icon": "<tg-emoji emoji-id=5298831909059573013>✈️</tg-emoji>",
+            "name": "medalHacker"
+        },
+        "15": {
+            "icon": "<tg-emoji emoji-id=\"5206583961525987895\">🌟</tg-emoji>",
+            "name": "medalOlya"
+        }
+    },
+    "fontsList": {
+        "1": {
+            "name": "fontBrokenHeart",
+            "alphabet": {
+                "a": "<tg-emoji emoji-id=5409137153236027360>🔤</tg-emoji>",
+                "b": "<tg-emoji emoji-id=5408945232622406308>🔤</tg-emoji>",
+                "c": "<tg-emoji emoji-id=5409322309276159090>🔤</tg-emoji>",
+                "d": "<tg-emoji emoji-id=5407025519680048675>🔤</tg-emoji>",
+                "e": "<tg-emoji emoji-id=5406949528823681165>🔤</tg-emoji>",
+                "f": "<tg-emoji emoji-id=5407030819669690198>🔤</tg-emoji>",
+                "g": "<tg-emoji emoji-id=5407049335273703749>🔤</tg-emoji>",
+                "h": "<tg-emoji emoji-id=5406647669932183391>🔤</tg-emoji>",
+                "i": "<tg-emoji emoji-id=5404738806077215544>🔤</tg-emoji>",
+                "j": "<tg-emoji emoji-id=5406588983499049950>🔤</tg-emoji>",
+                "k": "<tg-emoji emoji-id=5406600575615780170>🔤</tg-emoji>",
+                "l": "<tg-emoji emoji-id=5420200885911308948>🔤</tg-emoji>",
+                "m": "<tg-emoji emoji-id=5424604812232642061>🔤</tg-emoji>",
+                "n": "<tg-emoji emoji-id=5422886859673980359>🔤</tg-emoji>",
+                "o": "<tg-emoji emoji-id=5429603505625122333>🔤</tg-emoji>",
+                "p": "<tg-emoji emoji-id=5429525543378766415>🔤</tg-emoji>",
+                "q": "<tg-emoji emoji-id=5429243329667682061>🔤</tg-emoji>",
+                "r": "<tg-emoji emoji-id=5443020854608808056>🔤</tg-emoji>",
+                "s": "<tg-emoji emoji-id=5447518935203205730>🔤</tg-emoji>",
+                "t": "<tg-emoji emoji-id=5447566184138429614>🔤</tg-emoji>",
+                "u": "<tg-emoji emoji-id=5449655243346299182>🔤</tg-emoji>",
+                "v": "<tg-emoji emoji-id=5449796199877987739>🔤</tg-emoji>",
+                "w": "<tg-emoji emoji-id=5462986770293477135>🔤</tg-emoji>",
+                "x": "<tg-emoji emoji-id=5465396861126855790>🔤</tg-emoji>",
+                "y": "<tg-emoji emoji-id=5463244318007381084>🔤</tg-emoji>",
+                "z": "<tg-emoji emoji-id=5465163464014057932>🔤</tg-emoji>"
+            }
+        },
+        "4": {
+            "name": "fontBotOwner",
+            "alphabet": {
+                "a": "<tg-emoji emoji-id=5258088870037178045>🌸</tg-emoji>",
+                "b": "<tg-emoji emoji-id=5258149356061608173>🌸</tg-emoji>",
+                "c": "<tg-emoji emoji-id=5258098233065883922>🌸</tg-emoji>",
+                "d": "<tg-emoji emoji-id=5256254815922571875>🌸</tg-emoji>",
+                "e": "<tg-emoji emoji-id=5258374223369357190>🌸</tg-emoji>",
+                "f": "<tg-emoji emoji-id=5256095378146607840>🌸</tg-emoji>",
+                "g": "<tg-emoji emoji-id=5258389934359725760>🌸</tg-emoji>",
+                "h": "<tg-emoji emoji-id=5258092903011469949>🌸</tg-emoji>",
+                "i": "<tg-emoji emoji-id=5256213721675483205>🌸</tg-emoji>",
+                "j": "<tg-emoji emoji-id=5258400598763521475>🌸</tg-emoji>",
+                "k": "<tg-emoji emoji-id=5255779182654276494>🌸</tg-emoji>",
+                "l": "<tg-emoji emoji-id=5258187911983024781>🌸</tg-emoji>",
+                "m": "<tg-emoji emoji-id=5258511920020867972>🌸</tg-emoji>",
+                "n": "<tg-emoji emoji-id=5258209219315779671>🌸</tg-emoji>",
+                "o": "<tg-emoji emoji-id=5258286455712663949>🌸</tg-emoji>",
+                "p": "<tg-emoji emoji-id=5255841524104580774>🌸</tg-emoji>",
+                "q": "<tg-emoji emoji-id=5258353375598102183>🌸</tg-emoji>",
+                "r": "<tg-emoji emoji-id=5258175039966037965>🌸</tg-emoji>",
+                "s": "<tg-emoji emoji-id=5256189416455556028>🌸</tg-emoji>",
+                "t": "<tg-emoji emoji-id=5255978052524984344>🌸</tg-emoji>",
+                "u": "<tg-emoji emoji-id=5258416262509251564>🌸</tg-emoji>",
+                "v": "<tg-emoji emoji-id=5258271088319677634>🌸</tg-emoji>",
+                "w": "<tg-emoji emoji-id=5258071952160999132>🌸</tg-emoji>",
+                "x": "<tg-emoji emoji-id=5258453839178123843>🌸</tg-emoji>",
+                "y": "<tg-emoji emoji-id=5255861959558973651>🌸</tg-emoji>",
+                "z": "<tg-emoji emoji-id=5255979925130731524>🌸</tg-emoji>",
+                "1": "<tg-emoji emoji-id=5256097057478820546>🌸</tg-emoji>",
+                "2": "<tg-emoji emoji-id=5256238701205274883>🌸</tg-emoji>",
+                "3": "<tg-emoji emoji-id=5258021035323705055>🌸</tg-emoji>",
+                "4": "<tg-emoji emoji-id=5256220533493613695>🌸</tg-emoji>",
+                "5": "<tg-emoji emoji-id=5257967412657016286>🌸</tg-emoji>",
+                "6": "<tg-emoji emoji-id=5258373699383348033>🌸</tg-emoji>",
+                "7": "<tg-emoji emoji-id=5258500491112893369>🌸</tg-emoji>",
+                "8": "<tg-emoji emoji-id=5256004260415425624>🌸</tg-emoji>",
+                "9": "<tg-emoji emoji-id=5255726406096147885>🌸</tg-emoji>",
+                "0": "<tg-emoji emoji-id=5255731731855590864>🌸</tg-emoji>"
+            }
+        },
+        "7": {
+            "name": "fontWindows",
+            "alphabet": {
+                "a": "<tg-emoji emoji-id=5386505875336744038>🔤</tg-emoji>",
+                "b": "<tg-emoji emoji-id=5386321947657257487>🔤</tg-emoji>",
+                "c": "<tg-emoji emoji-id=5384215120169682553>🔤</tg-emoji>",
+                "d": "<tg-emoji emoji-id=5386426160743729289>🔤</tg-emoji>",
+                "e": "<tg-emoji emoji-id=5386800802151025866>🔤</tg-emoji>",
+                "f": "<tg-emoji emoji-id=5393333662156604061>🔤</tg-emoji>",
+                "g": "<tg-emoji emoji-id=5422797979620755642>🔤</tg-emoji>",
+                "h": "<tg-emoji emoji-id=5422604083322176565>🔤</tg-emoji>",
+                "i": "<tg-emoji emoji-id=5431452012304685092>🔤</tg-emoji>",
+                "j": "<tg-emoji emoji-id=5429344592111616858>🔤</tg-emoji>",
+                "k": "<tg-emoji emoji-id=5429364683968627434>🔤</tg-emoji>",
+                "l": "<tg-emoji emoji-id=5431726486484698393>🔤</tg-emoji>",
+                "m": "<tg-emoji emoji-id=5429523155376950535>🔤</tg-emoji>",
+                "n": "<tg-emoji emoji-id=5429377452906398156>🔤</tg-emoji>",
+                "o": "<tg-emoji emoji-id=5431554494519329784>🔤</tg-emoji>",
+                "p": "<tg-emoji emoji-id=5431461800535146648>🔤</tg-emoji>",
+                "q": "<tg-emoji emoji-id=5433792524667865001>🔤</tg-emoji>",
+                "r": "<tg-emoji emoji-id=5433739992922868816>🔤</tg-emoji>",
+                "s": "<tg-emoji emoji-id=5434018732005412781>🔤</tg-emoji>",
+                "t": "<tg-emoji emoji-id=5433670878309139413>🔤</tg-emoji>",
+                "u": "<tg-emoji emoji-id=5436174182817744875>🔤</tg-emoji>",
+                "v": "<tg-emoji emoji-id=5436322247520309116>🔤</tg-emoji>",
+                "w": "<tg-emoji emoji-id=5251255014428526435>🔤</tg-emoji>",
+                "x": "<tg-emoji emoji-id=5433870383835006079>🔤</tg-emoji>",
+                "y": "<tg-emoji emoji-id=5436309427042929352>🔤</tg-emoji>",
+                "z": "<tg-emoji emoji-id=5436175613041852394>🔤</tg-emoji>"
+            }
+        },
+        "11": {
+            "name": "fontPepegog",
+            "alphabet": {
+                "a": "<tg-emoji emoji-id=5438357284629535015>🅰️</tg-emoji>",
+                "b": "<tg-emoji emoji-id=5438151199213767386>🅱️</tg-emoji>",
+                "c": "<tg-emoji emoji-id=5440691092548764362>🔠</tg-emoji>",
+                "d": "<tg-emoji emoji-id=5438595462040935467>🔠</tg-emoji>",
+                "e": "<tg-emoji emoji-id=5438364238181585292>🔠</tg-emoji>",
+                "f": "<tg-emoji emoji-id=5438472325328557285>🔠</tg-emoji>",
+                "g": "<tg-emoji emoji-id=5438490991256425237>🔠</tg-emoji>",
+                "h": "<tg-emoji emoji-id=5438140088133373815>🔠</tg-emoji>",
+                "i": "<tg-emoji emoji-id=5438124871064244516>🔠</tg-emoji>",
+                "j": "<tg-emoji emoji-id=5438350528645978209>🔠</tg-emoji>",
+                "k": "<tg-emoji emoji-id=5438222594455130477>🔠</tg-emoji>",
+                "l": "<tg-emoji emoji-id=5440489989295063056>🔠</tg-emoji>",
+                "m": "<tg-emoji emoji-id=5438394655139975927>🔠</tg-emoji>",
+                "n": "<tg-emoji emoji-id=5438325274238276522>🔠</tg-emoji>",
+                "o": "<tg-emoji emoji-id=5438318879031973001>⭕️</tg-emoji>",
+                "p": "<tg-emoji emoji-id=5438121456565245276>🔠</tg-emoji>",
+                "q": "<tg-emoji emoji-id=5440811824079455264>🔠</tg-emoji>",
+                "r": "<tg-emoji emoji-id=5438456137596817295>🔠</tg-emoji>",
+                "s": "<tg-emoji emoji-id=5440672572649783397>🔠</tg-emoji>",
+                "t": "<tg-emoji emoji-id=5438142776782902084>🔠</tg-emoji>",
+                "u": "<tg-emoji emoji-id=5440809268573913531>🔠</tg-emoji>",
+                "v": "<tg-emoji emoji-id=5440838070624603421>🔠</tg-emoji>",
+                "w": "<tg-emoji emoji-id=5438650579356243636>🔠</tg-emoji>",
+                "x": "<tg-emoji emoji-id=5440483040037981324>🔠</tg-emoji>",
+                "y": "<tg-emoji emoji-id=5440439038098032972>🔠</tg-emoji>",
+                "z": "<tg-emoji emoji-id=5438553178087903810>🔠</tg-emoji>"
+            }
+        },
+        "12": {
+            "name": "fontVildang",
+            "alphabet": {
+                "a": "<tg-emoji emoji-id=5931650157069209732>🌌</tg-emoji>",
+                "b": "<tg-emoji emoji-id=5931718210826015530>🌌</tg-emoji>",
+                "c": "<tg-emoji emoji-id=5934007969560662026>🌌</tg-emoji>",
+                "d": "<tg-emoji emoji-id=5931485303339487569>🌌</tg-emoji>",
+                "e": "<tg-emoji emoji-id=5931798359210726294>🌌</tg-emoji>",
+                "f": "<tg-emoji emoji-id=5931340717560436387>🌌</tg-emoji>",
+                "g": "<tg-emoji emoji-id=5931733805852267306>🌌</tg-emoji>",
+                "h": "<tg-emoji emoji-id=5933606647816524196>🌌</tg-emoji>",
+                "i": "<tg-emoji emoji-id=5933870247139349205>🌌</tg-emoji>",
+                "j": "<tg-emoji emoji-id=5931793029156311768>🌌</tg-emoji>",
+                "k": "<tg-emoji emoji-id=5931321415977406740>🌌</tg-emoji>",
+                "l": "<tg-emoji emoji-id=5931595825732916213>🌌</tg-emoji>",
+                "m": "<tg-emoji emoji-id=5931432745824687777>🌌</tg-emoji>",
+                "n": "<tg-emoji emoji-id=5931567109581577024>🌌</tg-emoji>",
+                "o": "<tg-emoji emoji-id=5931502917000369547>🌌</tg-emoji>",
+                "p": "<tg-emoji emoji-id=5931735360630427903>🌌</tg-emoji>",
+                "q": "<tg-emoji emoji-id=5931269249304630789>🌌</tg-emoji>",
+                "r": "<tg-emoji emoji-id=5931547271127634375>🌌</tg-emoji>",
+                "s": "<tg-emoji emoji-id=5931720495748617069>🌌</tg-emoji>",
+                "t": "<tg-emoji emoji-id=5931521351000003636>🌌</tg-emoji>",
+                "u": "<tg-emoji emoji-id=5931802267630966027>🌌</tg-emoji>",
+                "v": "<tg-emoji emoji-id=5931755645760967578>🌌</tg-emoji>",
+                "w": "<tg-emoji emoji-id=5931717837163860835>🌌</tg-emoji>",
+                "x": "<tg-emoji emoji-id=5931566074494456204>🌌</tg-emoji>",
+                "y": "<tg-emoji emoji-id=5931762397449556514>🌌</tg-emoji>",
+                "z": "<tg-emoji emoji-id=5931327098219140634>🌌</tg-emoji>"
+            }
+        },
+        "13": {
+            "name": "fontSkelet",
+            "alphabet": {
+                "a": "<tg-emoji emoji-id=\"5447127715222138904\">💀</tg-emoji>",
+                "b": "<tg-emoji emoji-id=\"5467497117314463299\">💀</tg-emoji>",
+                "c": "<tg-emoji emoji-id=\"5472064750609248521\">💀</tg-emoji>",
+                "d": "<tg-emoji emoji-id=\"5472139156622687104\">💀</tg-emoji>",
+                "e": "<tg-emoji emoji-id=\"5213439914741349174\">💀</tg-emoji>",
+                "f": "<tg-emoji emoji-id=\"5190497616785322219\">💀</tg-emoji>",
+                "g": "<tg-emoji emoji-id=\"5199635039448479968\">💀</tg-emoji>",
+                "h": "<tg-emoji emoji-id=\"5201706588074685706\">💀</tg-emoji>",
+                "i": "<tg-emoji emoji-id=\"5447269367538528881\">💀</tg-emoji>",
+                "j": "<tg-emoji emoji-id=\"5471937619577289718\">💀</tg-emoji>",
+                "k": "<tg-emoji emoji-id=\"5447608369307202094\">💀</tg-emoji>",
+                "l": "<tg-emoji emoji-id=\"5461162611783513523\">💀</tg-emoji>",
+                "m": "<tg-emoji emoji-id=\"5462994849126955869\">💀</tg-emoji>",
+                "n": "<tg-emoji emoji-id=\"5465322665566813121\">💀</tg-emoji>",
+                "o": "<tg-emoji emoji-id=\"5449808114117260862\">💀</tg-emoji>",
+                "p": "<tg-emoji emoji-id=\"5465587351516362959\">💀</tg-emoji>",
+                "q": "<tg-emoji emoji-id=\"5211042743169596798\">💀</tg-emoji>",
+                "r": "<tg-emoji emoji-id=\"5472390137331597103\">💀</tg-emoji>",
+                "s": "<tg-emoji emoji-id=\"5212938400000129633\">💀</tg-emoji>",
+                "t": "<tg-emoji emoji-id=\"5458567420744578353\">💀</tg-emoji>",
+                "u": "<tg-emoji emoji-id=\"5204158421695215411\">💀</tg-emoji>",
+                "v": "<tg-emoji emoji-id=\"5447434015109820755\">💀</tg-emoji>",
+                "w": "<tg-emoji emoji-id=\"5462990214857240944\">💀</tg-emoji>",
+                "x": "<tg-emoji emoji-id=\"5458578076558441467\">💀</tg-emoji>",
+                "y": "<tg-emoji emoji-id=\"5195354662156382949\">💀</tg-emoji>",
+                "z": "<tg-emoji emoji-id=\"5460869548985038364\">💀</tg-emoji>"
+            }
+        },
+        "14": {
+            "name": "fontHacker",
+            "alphabet": {
+                "a": "<tg-emoji emoji-id=5193141001652285304>🅰️</tg-emoji>",
+                "b": "<tg-emoji emoji-id=5203919265031270345>🔤</tg-emoji>",
+                "c": "<tg-emoji emoji-id=5204202483764701671>🔤</tg-emoji>",
+                "d": "<tg-emoji emoji-id=5204140275458386538>🔤</tg-emoji>",
+                "e": "<tg-emoji emoji-id=5204092850429503447>🔤</tg-emoji>",
+                "f": "<tg-emoji emoji-id=5204372878002236129>🔤</tg-emoji>",
+                "g": "<tg-emoji emoji-id=5204192583865085306>🔤</tg-emoji>",
+                "h": "<tg-emoji emoji-id=5204225350170587488>🔤</tg-emoji>",
+                "i": "<tg-emoji emoji-id=5193006234168469933>🔤</tg-emoji>",
+                "j": "<tg-emoji emoji-id=5226962958575217382>🔤</tg-emoji>",
+                "k": "<tg-emoji emoji-id=5256130695662679573>🔤</tg-emoji>",
+                "l": "<tg-emoji emoji-id=5192870465957277760>🔤</tg-emoji>",
+                "m": "<tg-emoji emoji-id=5231183794735690806>🔤</tg-emoji>",
+                "n": "<tg-emoji emoji-id=5260561594378630278>🔤</tg-emoji>",
+                "o": "<tg-emoji emoji-id=5260711437197652122>🔤</tg-emoji>",
+                "p": "<tg-emoji emoji-id=5262739632423974354>🔤</tg-emoji>",
+                "q": "<tg-emoji emoji-id=5255851097586676061>🔤</tg-emoji>",
+                "r": "<tg-emoji emoji-id=5192954900719349873>🔤</tg-emoji>",
+                "s": "<tg-emoji emoji-id=5231345517434253685>🔤</tg-emoji>",
+                "t": "<tg-emoji emoji-id=5193081361736414586>🔤</tg-emoji>",
+                "u": "<tg-emoji emoji-id=5224446056200156529>🔤</tg-emoji>",
+                "v": "<tg-emoji emoji-id=5231337387061164593>🔤</tg-emoji>",
+                "w": "<tg-emoji emoji-id=5226868812892089070>🔤</tg-emoji>",
+                "x": "<tg-emoji emoji-id=5190870789313801463>🔤</tg-emoji>",
+                "y": "<tg-emoji emoji-id=5262999654039039288>🔤</tg-emoji>",
+                "z": "<tg-emoji emoji-id=5260237736664643163>🔤</tg-emoji>"
+            }
+        }
+    }
+}

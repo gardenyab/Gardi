@@ -1,0 +1,15 @@
+{
+    "basic": [
+        {
+            "name": "",
+            "class": "",
+            "image": "",
+            "hp": "",
+            "damage": {
+                "class1": 0,
+                "class2": 0,
+                "class3": 0
+            }
+        }
+    ]
+}

@@ -1,0 +1,90 @@
+{
+    "botToken": "",
+    "apiId": 0,
+    "apiHash": "",
+    "supportChatUsername": "",
+    "newsChannelUsername": "",
+    "isBeta": false,
+    "betaTestersIds": [],
+    "startText": "Gardi",
+    "version": "2.1",
+    "logsChatId": 0,
+    "backupChatId": 0,
+    "adminsIds": [],
+    "userInfoEmoji": [],
+    "errorEmoji": [],
+    "globalBoost": 1,
+    "cookiesPerFarm": [
+        100,
+        300
+    ],
+    "diamondsPerFarm": [
+        0,
+        20
+    ],
+    "farmTime": 900,
+    "pageSymbol": " »",
+    "toggleText": " ~ {}",
+    "availableLangs": [
+        "ru",
+        "eng",
+        "ja"
+    ],
+    "limits": {
+        "warns": [
+            1,
+            15
+        ],
+        "nameLength": [
+            3,
+            15
+        ]
+    },
+    "defaultSteamApiKey": "",
+    "casApiKey": "",
+    "steamFreeAttempts": 5,
+    "chatCommandsList": [
+        "adminList",
+        "whoAreYou",
+        "whoAmI",
+        "report",
+        "mute",
+        "ban",
+        "kick",
+        "warn",
+        "muteList",
+        "banList",
+        "cookiesFarm",
+        "cookiesTop",
+        "boost",
+        "diamondsTop",
+        "nowPlaying",
+        "steamInfo",
+        "bag",
+        "shop",
+        "rp"
+    ],
+    "bakeTime": 1800,
+    "bakeCollectTime": 1800,
+    "bakeCookies": [
+        5000,
+        20000
+    ],
+    "event": [
+        false,
+        ""
+    ],
+    "changelogUrl": "",
+    "spotifyClientId": "",
+    "spotifyClientSecret": "",
+    "spotifyRedirectUri": "https://example.com/spotify",
+    "lastFmApiKey": "",
+    "captchaUrl": "https://example.com/g-captcha",
+    "quotesEndpoint": "",
+    "maxThemeSize": 2,
+    "topCount": {
+        "global": 25,
+        "local": 25
+    },
+    "groqApiKey": ""
+}

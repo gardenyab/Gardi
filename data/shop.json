@@ -1,0 +1,223 @@
+{
+    "shopItems": [
+        {
+            "id": "ingredients",
+            "title": "ingredientsTitle",
+            "cost": [
+                20,
+                "diamonds"
+            ],
+            "item": [
+                true,
+                "ingredients"
+            ],
+            "oneBuy": false
+        },
+        {
+            "id": "medalDiamonds",
+            "title": "medalDiamonds",
+            "cost": [
+                5,
+                "diamonds"
+            ],
+            "item": [
+                "5",
+                "medals"
+            ],
+            "oneBuy": true
+        },
+        {
+            "id": "medalVk",
+            "title": "medalVk",
+            "cost": [
+                50,
+                "diamonds"
+            ],
+            "item": [
+                "9",
+                "medals"
+            ],
+            "oneBuy": true
+        },
+        {
+            "id": "medalOlga",
+            "title": "medalOlga",
+            "cost": [
+                300,
+                "cookies"
+            ],
+            "item": [
+                "10",
+                "medals"
+            ],
+            "oneBuy": true
+        },
+        {
+            "id": "medalCookies",
+            "title": "medalCookies",
+            "cost": [
+                600000,
+                "cookies"
+            ],
+            "item": [
+                "6",
+                "medals"
+            ],
+            "oneBuy": true
+        },
+        {
+            "id": "15000cookies",
+            "title": "15000cookies",
+            "cost": [
+                10,
+                "diamonds"
+            ],
+            "item": [
+                1500,
+                "cookies"
+            ],
+            "oneBuy": true
+        },
+        {
+            "id": "30000cookies",
+            "title": "30000cookies",
+            "cost": [
+                20,
+                "diamonds"
+            ],
+            "item": [
+                30000,
+                "cookies"
+            ],
+            "oneBuy": false
+        },
+        {
+            "id": "150000cookies",
+            "title": "150000cookies",
+            "cost": [
+                100,
+                "diamonds"
+            ],
+            "item": [
+                15000,
+                "cookies"
+            ],
+            "oneBuy": false
+        },
+        {
+            "id": "10diamonds",
+            "title": "10diamonds",
+            "cost": [
+                20000,
+                "cookies"
+            ],
+            "item": [
+                10,
+                "diamonds"
+            ],
+            "oneBuy": false
+        },
+        {
+            "id": "20diamonds",
+            "title": "20diamonds",
+            "cost": [
+                40000,
+                "cookies"
+            ],
+            "item": [
+                20,
+                "diamonds"
+            ],
+            "oneBuy": false
+        },
+        {
+            "id": "100diamonds",
+            "title": "100diamonds",
+            "cost": [
+                200000,
+                "cookies"
+            ],
+            "item": [
+                100,
+                "diamonds"
+            ],
+            "oneBuy": false
+        },
+        {
+            "id": "1000diamonds",
+            "title": "1000diamonds",
+            "cost": [
+                2000000,
+                "cookies"
+            ],
+            "item": [
+                1000,
+                "diamonds"
+            ],
+            "oneBuy": false
+        },
+        {
+            "id": "medalHacker",
+            "title": "medalHacker",
+            "cost": [
+                50,
+                "diamonds"
+            ],
+            "item": [
+                "14",
+                "medals"
+            ],
+            "font": "14",
+            "oneBuy": true
+        },
+        {
+            "id": "medalOlya",
+            "title": "medalOlya",
+            "cost": [
+                15,
+                "diamonds"
+            ],
+            "item": [
+                "15",
+                "medals"
+            ],
+            "oneBuy": true
+        },
+        {
+            "id": "fontHacker",
+            "title": "fontHacker",
+            "cost": [
+                50,
+                "diamonds"
+            ],
+            "item": [
+                "14",
+                "fonts"
+            ],
+            "oneBuy": true
+        }
+    ],
+    "shopLocales": {
+        "medalCookies": "Медаль печенек",
+        "ingredientsTitle": "Ингредиенты",
+        "medalDiamonds": "Алмазная медаль",
+        "15000cookies": "15000 печенек",
+        "30000cookies": "30000 печенек",
+        "150000cookies": "150000 печенек",
+        "10diamonds": "10 кристаллов",
+        "20diamonds": "20 кристаллов",
+        "100diamonds": "100 кристаллов",
+        "1000diamonds": "1000 кристаллов",
+        "medalVk": "VK, VK, VK и вк! (медалька)",
+        "medalOlga": "Ольга 300 метров от вас",
+        "medalOlya": "Еще одна Оля",
+        "medalHacker": "Хакерская медаль",
+        "fontHacker": "Хакерский шрифт",
+        "fontBrokenHeart": "Шрифт разбитого сердца",
+        "fontBotOwner": "Шрифт сакуры",
+        "fontWindows": "Шрифт Windows",
+        "fontPepegog": "Шрифт Пепегога",
+        "fontVildang": "Космический шрифт",
+        "fontSkelet": "Шрифт скелета"
+    }
+}

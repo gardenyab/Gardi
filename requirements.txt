@@ -1,0 +1,13 @@
+aiogram
+google-genai
+pydub
+ffmpeg-python
+pyyaml
+hydrogram
+tgcrypto
+colorama
+Pillow
+steampy
+openai
+spotipy
+aiosqlite

@@ -1,0 +1,34 @@
+{
+    "downgrade226": {
+        "cookies": 7000,
+        "diamonds": 10,
+        "vip": 432000,
+        "boost": 0.3,
+        "activations": null,
+        "onlyVip": false
+    },
+    "welcome20": {
+        "cookies": 10000,
+        "diamonds": 20,
+        "boost": 0,
+        "activations": null
+    },
+    "windaok": {
+        "cookies": 10000,
+        "diamonds": 20,
+        "boost": 1,
+        "activations": 1
+    },
+    "21soon": {
+        "cookies": 15000,
+        "diamonds": 15,
+        "boost": 1,
+        "activations": 1
+    },
+    "21soon2": {
+        "cookies": 1500,
+        "diamonds": 20,
+        "boost": 1,
+        "activations": 10
+    }
+}

@@ -1,0 +1,1271 @@
+_name: 🇬🇧 ({percent}%)
+_description: Just English
+_author: '@your_news_channel'
+common:
+    noAccess: 🔒
+    nextButton: ➡️
+    prevButton: ⬅️
+    closeButton: ❌ Close
+    cancelButton: ❌ Cancel
+    notForYou: ❌ This button isn't for you, pal
+    changeButton: ✏️ Change
+    setButton: ✏️ Set
+    yesButton: ✅ Yes
+    noButton: ❌ No
+    backButton: ◀️ Back
+    disableButton: ❌ Disable
+    tryAgain: 🔄 Try Again
+    waitPlease: Please wait...
+    collectingData: <tg-emoji emoji-id="5776213190387961618">🕓</tg-emoji> Fetching data...
+    turnOn: ✅ Enable
+    turnOff: ❌ Disable
+    turnOnStatus: ✅ Enabled
+    turnOffStatus: ❌ Disabled
+    replyToMessage: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> Reply to a user's message or enter their username, I'm not psychic!
+    enterNum: ❌ Enter a number greater than {num}.
+    for: for {time}
+    thereIsNot: None
+    forever: permanently
+    commandDisabled: ⚠️ This feature is disabled in this chat.
+    commandUnavailable: <tg-emoji emoji-id='5879895758202735862'>🔒</tg-emoji> This command is currently disabled, follow news on our channel ~ <b>{newsChannelUsername}</b>
+    error: '<blockquote><b>{emoji} An error occurred :(</b></blockquote>
+
+        <blockquote>Report it in <b>{supportChatUsername}</b>. Error ID - <code>{errorId}</code></blockquote>
+
+        '
+    connectionError: <tg-emoji emoji-id="5276307163529092252">🤬</tg-emoji> Ping is too high for some reason, please try again.
+    eulaButton: 📑 EULA
+    addToGroup: ➕ Add to group
+    goToBotSettings: ⚙️ Go to Bot Settings
+    userNotFoundInChat: "<blockquote><tg-emoji emoji-id=\"5226672086210090477\">\U0001F527</tg-emoji> User not found in this chat. They might have never been here, or data hasn't updated yet. \n<b>Make sure the user is in the chat and try again later</b></blockquote>\n"
+    incorrectNameLength: <tg-emoji emoji-id="5350477112677515642">⚠️</tg-emoji> Name length must be between {min} and {max} characters
+rights:
+    botNeedRights: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> I don't have enough permissions to perform this command.
+    userIsAdmin: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> I cannot restrict an administrator.
+    botCannotLimit: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> I cannot restrict myself.
+    cantLimitYourself: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> You cannot restrict yourself.
+    noRights: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> <b>You are missing the following permissions</b> ~ {rights}
+    noRightsCallback: 🚫 You are missing the following permissions ~ {rights}
+    can_restrict_members: Ban users
+    can_delete_messages: Delete messages
+    can_manage_video_chats: Manage video chats
+    can_promote_members: Add new admins
+    can_change_info: Change group info
+    can_invite_users: Add members
+    can_pin_messages: Pin messages
+    can_manage_topics: Manage topics
+    is_anonymous: Anonymity
+    can_manage_chat: Manage chat
+captcha:
+    text: '{userName}, select the emoji shown in the picture to get permission to chat.'
+    correct: <tg-emoji emoji-id="5201730588351945766">🎊</tg-emoji> Great job, you can chat freely now!
+    incorrect: <tg-emoji emoji-id="5350477112677515642">⚠️</tg-emoji> Sorry, wrong emoji! You can ask chat admins to unmute you.
+    correctError: <tg-emoji emoji-id="5438239044179863743">😳</tg-emoji> Ummm, you passed captcha, but the bot couldn't unmute you ._.
+    button: 🛡️ Captcha
+    settingsText: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5469925779586443576">🛡</tg-emoji> <b>Captcha</b> ~ Member verification challenge upon joining.</blockquote>
+
+        '
+quote:
+    generateError: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> Sticker creation error.
+    wait: <tg-emoji emoji-id='5776213190387961618'>🕓</tg-emoji> Please wait...
+    enterUNAndText: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> Enter username and text.
+    addToPack: ➕ Add to sticker pack
+    viewPack: ✅ Open sticker pack
+    needReply: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> Reply to a user's message.
+antispam:
+    spammerDetected: '<tg-emoji emoji-id="5350626912546865231">‼️</tg-emoji> {userName} joined the chat, but they are in our antispam database for: "<b>{reason}</b>"
+
+
+        <blockquote>I''ve muted them. If you want me to leave them alone, <b>click the button below</b>.</blockquote>
+
+        '
+    error: <tg-emoji emoji-id="5406835879694050722">❎</tg-emoji> {userName} joined the chat, but they are listed in the antispam database. I tried to restrict them, but they stunned me with their coolness.
+    deleteError: Failed to ban {userName} ({spammerId}) in chat "{chatTitle}".
+    yourselfReport: <tg-emoji emoji-id="5368818100500178282">😳</tg-emoji> Oh come on, don't do this, please... I get it, but reporting yourself is <b>a pretty bad idea</b>
+    button: 🛡 Antispam System
+    info: '<tg-emoji emoji-id="5778423822940114949">🛡</tg-emoji> <b>Antispam System</b>
+
+
+        <blockquote>•. Protection against unwanted users (spammers, scammers, etc.) that filters suspicious messages and restricts chat access for violators.</blockquote>
+
+        <blockquote>•. To report a user, reply to their message with the /report command – we will review the complaint and take action!</blockquote>
+
+        <blockquote>•. If your account ended up in the antispam system, the bot will ignore ALL your commands and automatically restrict you in groups upon joining if protection is enabled. You can only rejoin the chat after the ban is lifted if the group owner permits re-adding.</blockquote>
+
+        '
+    reportSent: <tg-emoji emoji-id="5420141555233071341">😊</tg-emoji> <b>Report sent!</b> Thank you for maintaining order in our beloved <b>Telegram</b>.
+    youNotInAntispam: <tg-emoji emoji-id="5332630862137685609">💖</tg-emoji> You are not in our antispam database, you can sleep soundly.
+    youInAntispam: '<tg-emoji emoji-id="5373301389227226013">😷</tg-emoji><b> Oops!</b>
+
+
+        <blockquote>Turns out you are in our antispam database. The bot will ignore all your commands except Start and My Spam. You can apply for removal from the database in {supportChat}</blockquote>
+
+        <blockquote>Block reason ~ <b>{reason}</b>.</blockquote>
+
+        '
+    warning: '❗ Warning from Antispam system '
+    addToIgnoreList: ✅ Add to ignore list
+    ignoreList: '<tg-emoji emoji-id="5235482949624800222">🥺</tg-emoji><b> Users added to antispam ignore list</b>
+
+
+        {users}
+
+        '
+    addToIgnoreListSuccess: "<tg-emoji emoji-id=\"5235615616869610663\">\U0001F64F</tg-emoji> Yup, I won't try to restrict {userName} anymore. \n\n<blockquote>If you <b>change your mind</b>, check /ignoreList</blockquote>\n"
+    addToIgnoreListUnmuteError: "<tg-emoji emoji-id=\"5235615616869610663\">\U0001F64F</tg-emoji> Yup, I won't try to restrict {userName} anymore. \n\n<blockquote>If you <b>change your mind</b>, check /ignoreList</blockquote>\n<blockquote>I failed to unmute them though</blockquote>\n"
+    reasonOther: Other
+moderation:
+    muteText: '<tg-emoji emoji-id="5890838600433536921">🔇</tg-emoji> <b>{name}</b> has been muted {time}
+
+
+        <blockquote>╭ <b>Admin</b> ~ {admin}
+
+        ╰ <b>Reason</b> ~ {reason}</blockquote>
+
+        '
+    unmuteText: <tg-emoji emoji-id='5825794181183836432'>✔️</tg-emoji> <b>{name}</b> has been unmuted.
+    muteReplyNeed: <tg-emoji emoji-id="5350626912546865231">‼️</tg-emoji> Reply to a message or enter the username of the user you want to restrict.
+    unmuteReplyNeed: <tg-emoji emoji-id="5350626912546865231">‼️</tg-emoji> Reply to a message or enter the username of the user you want to unmute.
+    unmuteNoNeed: <tg-emoji emoji-id="5235547387019142790">🥳</tg-emoji> They can already chat, hehe.
+    unmuteButton: 🗣️ Unmute
+    banText: '<tg-emoji emoji-id=''5872829476143894491''>🚫</tg-emoji> <b>{name}</b> was banned {time}
+
+
+        <blockquote>╭ <b>Admin</b> ~ {admin}
+
+        ╰ <b>Reason</b> ~ {reason}</blockquote>
+
+        '
+    unbanText: <tg-emoji emoji-id='5825794181183836432'>✔️</tg-emoji> User <b>{name}</b> has been unbanned. They can now be added back to the chat.
+    banReplyNeed: <tg-emoji emoji-id="5350626912546865231">‼️</tg-emoji> Reply to a message or enter the username of the user you want to ban.
+    unbanButton: 🚫 Unban
+    unbanNoNeed: <tg-emoji emoji-id="5235547387019142790">🥳</tg-emoji> No need to unban, yo.
+    unbanReplyNeed: <tg-emoji emoji-id="5350626912546865231">‼️</tg-emoji> Reply to a message or enter the username of the user you want to unban.
+    kickText: <tg-emoji emoji-id="6023877759342746998">👟</tg-emoji><b> {name}</b> was kicked from the group
+    youreKickedYourself: <tg-emoji emoji-id="5992248567908010889">🩴</tg-emoji> Yep, right this way out.
+    warnText: '<tg-emoji emoji-id=''5775887550262546277''>❗️</tg-emoji> <b>{name}</b> received a warning {time} <tg-spoiler>({warns} / {warnLimit})</tg-spoiler>
+
+
+        <blockquote>╭ <b>Admin</b> ~ {admin}
+
+        ╰ <b>Reason</b> ~ {reason}</blockquote>
+
+        '
+    unwarn1Text: <tg-emoji emoji-id='5825794181183836432'>✔️</tg-emoji> Some warnings were removed from the user <tg-spoiler>(1 of {warns})</tg-spoiler>.
+    unwarnCountText: <tg-emoji emoji-id='5825794181183836432'>✔️</tg-emoji> {count} warning(s) removed.
+    unwarnNumText: '<tg-emoji emoji-id=''5825794181183836432''>✔️</tg-emoji> Warning #{num} removed.'
+    unwarnNoWarns: <tg-emoji emoji-id='5220053623211305785'>❓</tg-emoji> There are no warnings anyway.
+    warnLimitText: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> <b>{name}</b> hit the warn limit <tg-spoiler>({warns} / {warnLimit})</tg-spoiler> and has been <b>permanently banned</b>
+    reasonNotSpecified: Not specified
+    automaticUnmuteError: "<tg-emoji emoji-id=\"5289772607556568230\">\U0001F636</tg-emoji> Mute duration for {userName} expired, but.... <b>I couldn't unmute them due to missing permissions</b> <tg-spoiler>(Ban Users permission).</tg-spoiler> \n\n<blockquote>They likely got unmuted automatically, but check just in case.</blockquote>\n"
+    automaticUnbanError: "<tg-emoji emoji-id=\"5289772607556568230\">\U0001F636</tg-emoji> Ban duration for {userName} expired, but.... <b>I couldn't unban them due to missing permissions</b> <tg-spoiler>(Ban Users permission).</tg-spoiler> \n\n<blockquote>They likely got unbanned automatically, but check just in case.</blockquote>\n"
+    automaticUnmuteAdminError: <tg-emoji emoji-id="5289772607556568230">😶</tg-emoji> Mute duration for {userName} expired, but.... <b>They are an admin</b>
+    automaticUnbanAdminError: <tg-emoji emoji-id="5289772607556568230">😶</tg-emoji> Ban duration for {userName} expired, but.... <b>They are an admin</b>
+    automaticUnmuteText: <tg-emoji emoji-id="5220081566268536865">😮</tg-emoji> Mute duration for {userName} expired. Next time, <b>try not to break the rules</b>.
+    automaticUnbanText: <tg-emoji emoji-id="5220081566268536865">😮</tg-emoji> Ban duration for {userName} expired. Next time, <b>try not to break the rules</b>.
+    linkToBotFound: Third-party bot link detected
+    bldSettings: "<tg-emoji emoji-id='5877260593903177342'>⚙</tg-emoji> <b>Settings</b> \n\n<blockquote>\U0001F916 Choose an automatic action when bot links are detected.</blockquote>\n"
+    bldPage: 🤖 BLD
+    bldSettings1: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+        •. Configure punishment type and duration for sending bot links in your chat
+
+
+        <blockquote><tg-emoji emoji-id="5931415565955503486">🤖</tg-emoji> <b>Status</b> ~ {botLinksDetectorStatus}
+
+        <tg-emoji emoji-id="5870734657384877785">✋</tg-emoji> <b>Punishment</b> ~ {botLinksDetectorAction}
+
+        <tg-emoji emoji-id="5778605968208170641">🕒</tg-emoji> <b>Duration</b> ~ {botLinksDetectorTime}</blockquote>
+
+        '
+    bldSettings2: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5870734657384877785">✋</tg-emoji> Select punishment and duration for bot links</blockquote>
+
+        '
+    bldTimeSettings: <tg-emoji emoji-id="5778605968208170641">🕒</tg-emoji> Change Duration
+    bldActionSettings: <tg-emoji emoji-id="5870734657384877785">✋</tg-emoji> Change Punishment
+    bldChangeTime: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5778605968208170641">🕒</tg-emoji> Enter new punishment duration</blockquote>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    bldChangeTimeSuccess: '<b><tg-emoji emoji-id=''5825794181183836432''>✔️</tg-emoji> New punishment duration set.</b>
+
+        <blockquote expandable><code>{newTime}</code></blockquote>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    bldChangeTimeError: '<blockquote><b><tg-emoji emoji-id=''5872829476143894491''>🚫</tg-emoji> Invalid duration format. Please try again.</b></blockquote>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    bldActions:
+        ban: Ban
+        mute: Mute
+        warn: Warn
+        deleteMsg: Delete Message
+profile:
+    whoAreYou: '<details><summary><b>{name}</b></summary><blockquote><ul><li><p><b>First seen</b> ~ {joinDate}</p></li><li><p><b>Warnings</b> ~ {warns} / {warnLimit}</p></li><li><p><b>Reputation</b> ~ {reputation}</p></li></ul></blockquote></details><p><tg-emoji emoji-id="5298520596945070277"></tg-emoji> <b>Activity</b> ~ {d} : {w} : {m} : {all} <tg-spoiler>(day, week, month, total)</tg-spoiler></p>
+
+        '
+    whoAmI: '<details><summary><b>{name}</b></summary><blockquote><ul><li><p><b>First seen</b> ~ {joinDate}</p></li><li><p><b>Warnings</b> ~ {warns} / {warnLimit}</p></li><li><p><b>Reputation</b> ~ {reputation}</p></li></ul></blockquote></details><p><tg-emoji emoji-id="5298520596945070277"></tg-emoji> <b>Activity</b> ~ {d} : {w} : {m} : {all} <tg-spoiler>(day, week, month, total)</tg-spoiler></p>
+
+        '
+    info: '<blockquote><tg-emoji emoji-id="5879785854284599288">ℹ️</tg-emoji> <b>Bot Info</b></blockquote>
+
+        <blockquote>~ A simple and reliable admin bot with gaming features and fully customizable text</blockquote>
+
+        <blockquote>• <a href="https://t.me/your_news_channel">News Channel</a>
+
+        • <b>Version</b> ~ {version}</blockquote>
+
+        '
+    chatActivity: '<tg-emoji emoji-id="5884336303415236350">📊</tg-emoji> <b>Chat Activity Statistics</b> (all time):
+
+
+        {active}
+
+        '
+    owner: 🫅 Owner
+    admin: 👮 Administrator
+    member: 🙋 Member
+    left: ⚰️ Left chat
+    bot: 🤖 Bot
+    newNickname: <tg-emoji emoji-id="5936017305585586269">🪪</tg-emoji> Are you sure you want to change your nickname to <b>{name}</b>?
+    newNicknameYes: <tg-emoji emoji-id="5936017305585586269">🪪</tg-emoji> Your nickname has been changed to <b>{name}</b>
+    resetNickname: <tg-emoji emoji-id="5936017305585586269">🪪</tg-emoji> Are you sure you want to reset your nickname?
+    resetNicknameYes: <tg-emoji emoji-id="5936017305585586269">🪪</tg-emoji> Your nickname has been reset
+    noNickname: <tg-emoji emoji-id="5936017305585586269">🪪</tg-emoji> No custom nickname set anyway
+    bag: '<tg-emoji emoji-id="5778311685638984859">🪙</tg-emoji> In your bag
+
+
+        <blockquote>╭ <b>Cookies</b> ~ {cookies}
+
+        ╰ <b>Diamond(s)</b> ~ {diamonds}</blockquote>
+
+
+        * <b>Boost level</b> ~ {boost}×
+
+        '
+    boost: "<tg-emoji emoji-id=\"5877613700344450910\">⏲</tg-emoji> <b>Your boost level</b> ~ {boost}×\n<blockquote><tg-emoji emoji-id=\"5775937998948404844\">➕</tg-emoji> Want to upgrade it? \n╰ <b>Upgrade cost</b> ~ {cost} diamonds</blockquote>\n"
+    upgradeBoostButton: ⬆️ Upgrade
+    upgradeBoostAllButton: ⬆️ Max Upgrade
+    upgradeBoostText: <tg-emoji emoji-id="5201730588351945766">🎊</tg-emoji> Yay, your boost level has increased to <b>{boost}×</b>.
+    medalCookies: Cookie Overlord
+    medalBrokenHeart: Why?
+    medalBanHamer: Hammer of Justice
+    medalBotOwner: Bot Owner (if you don't praise yourself, nobody will)
+    medalPoorCheaf: House is burning — burn the barn too
+economy:
+    farmText: '<tg-emoji emoji-id="5197302992465844937">🍪</tg-emoji> ~ <b>{name}, you earned {cookie} cookies {diamondsText}</b><tg-spoiler>({boost}×)</tg-spoiler>
+
+
+        <blockquote><tg-emoji emoji-id="5776213190387961618">🕓</tg-emoji> Next farm will be available in {minutes} minutes</blockquote>
+
+        '
+    farmErrorText: <tg-emoji emoji-id='5776213190387961618'>🕓</tg-emoji> Hey, don't rush! Wait another <b>{minutes} minutes {seconds} seconds</b> before farming cookies.
+    diamondsText: 'and {diamonds} diamonds '
+    noDiamonds: <tg-emoji emoji-id='5872829476143894491'>🚫</tg-emoji> Missing <b>{diamonds}</b> more diamonds
+    cookiesTopText: '<tg-emoji emoji-id="5877219383691972108">➕</tg-emoji> <b>Top Cookie Leaderboard in this chat!</b>
+
+
+        {users}
+
+        '
+    diamondsTopText: '<tg-emoji emoji-id="5807465992363710697">💎</tg-emoji> <b>Top Diamond Leaderboard in this chat!</b>
+
+
+        {users}
+
+        '
+    promocodeActivated: <tg-emoji emoji-id="5201730588351945766">🎊</tg-emoji> Promocode activated successfully!
+    promocodeError: <tg-emoji emoji-id="5321012601939838274">❌</tg-emoji> This promo code doesn't exist or you've already used it.
+    promocodeActivationsError: <tg-emoji emoji-id="5458779239941681169">😔</tg-emoji> Activations have run out...
+    ingredientsError: <tg-emoji emoji-id="5289772607556568230">😶</tg-emoji> You don't have enough <b>ingredients</b>, buy them in the shop.
+    bakeText: "<tg-emoji emoji-id=\"5255971360965930740\">\U0001F554</tg-emoji> You put the cookies in the oven, <b>come back in {time} minutes.</b> \n\n<blockquote>Don't be late!</blockquote>\n"
+    bakeError: <tg-emoji emoji-id="5255971360965930740">🕔</tg-emoji> Easy there, cookies aren't ready yet. <b>{time} minutes remaining</b>
+    bakeSuccess: <tg-emoji emoji-id="5201817428295696125">🍪</tg-emoji> You baked <b>{cookies} cookies</b>, sweet!
+    bakeBurned: <tg-emoji emoji-id="5458779239941681169">😔</tg-emoji> You came back too late, <b>{cookies} cookies burned to ashes</b>...
+    eventEnded: <tg-emoji emoji-id="5436062865855359364">☹️</tg-emoji> The event has <b>ended</b>, unfortunately...
+    tryNewFarmSystem: <blockquote>Try the new farming system by typing <code>bake</code></blockquote>
+    currency:
+        diamonds: diamonds
+        cookies: cookies
+shop:
+    title: <tg-emoji emoji-id="5258024802010026053">🛒</tg-emoji> <b>Shop</b>
+    menu: '<p><tg-emoji emoji-id="5258024802010026053">🛒</tg-emoji> <b>Shop</b></p>
+
+        <blockquote><p>Choose a category or check out the special offer.</p></blockquote>
+
+        <p>{buttons}</p>
+
+        <hr/>
+
+        <p>{closeButton}</p>
+
+        '
+    category: '<p><tg-emoji emoji-id="5258024802010026053">🛒</tg-emoji> <b>Shop &gt; {category}</b></p>
+
+        <p>{buttons}</p>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    categories:
+        medals: <tg-emoji emoji-id="5193102965421917083">🎖</tg-emoji> Medals
+        fonts: <tg-emoji emoji-id="5424845227322028112">🅰</tg-emoji> Fonts
+        cookies: <tg-emoji emoji-id="5370783443175086955">🍪</tg-emoji> Cookies
+        diamonds: <tg-emoji emoji-id="5228981786477881645">💎</tg-emoji> Diamonds
+    promoIngredients: '🔥 Special offer: {item} ~ {price}'
+    buyQuestion: '<p><tg-emoji emoji-id="5220053623211305785">❓</tg-emoji> Are you sure you want to buy <b>{item}</b> for <b>{price}</b>?</p>
+
+        {description}
+
+        <p>{buttons}</p>
+
+        '
+    alreadyBuyed: '<p><tg-emoji emoji-id="5420140979707459246">😳</tg-emoji> You already bought <b>{item}</b></p>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    buySuccess: '<p><tg-emoji emoji-id="5235478122081560535">👍</tg-emoji> You successfully bought <b>{item}</b> for <b>{price}</b></p>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    buyError1: '<p><tg-emoji emoji-id="5235471280198658407">👎</tg-emoji> You need <b>{count} {type}</b> more</p>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    buyError2: '<p><tg-emoji emoji-id="5235471280198658407">👎</tg-emoji> This item <b>no longer exists</b></p>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    descriptions:
+        ingredients: Needed to fuel the oven
+        medal: Medal "{icon}"
+        medalWithFont: 'Medal "{icon}", with font: {preview}'
+        cookies: Adds {count} cookies to your balance
+        diamonds: Adds {count} diamonds to your balance
+        font: 'Name font: {preview}'
+lists:
+    isEmpty: <blockquote><tg-emoji emoji-id="5208590209469401149">‼️</tg-emoji> List is empty.</blockquote>
+    muteText: '<b><tg-emoji emoji-id="5897853622057700958">🎙</tg-emoji> Muted Users List</b>
+
+
+        {users}
+
+        '
+    restrictedUser: '<blockquote><b>{name}</b>
+
+        ╰ {reason} ({time})</blockquote>
+
+        '
+    banText: '<b><tg-emoji emoji-id="5872829476143894491">🚫</tg-emoji> Banned Users List</b>
+
+
+        {users}
+
+        '
+    ownerText: Owner
+    adminText: Administrators
+    adminListText: '<tg-emoji emoji-id="5332764774923009578">👑</tg-emoji> <b>Owner</b>
+
+        <blockquote>•. {owner}</blockquote>
+
+
+        <tg-emoji emoji-id="5258212320282168974">🎈</tg-emoji> <b>Admins</b>
+
+        <blockquote>{admins}</blockquote>
+
+        '
+    warnText: '<tg-emoji emoji-id="5220197908342648622">❗</tg-emoji> <b>Your Warnings</b>
+
+
+        {warns}
+
+        '
+    warnItem: '<blockquote>From <b>{name}</b>
+
+        ╰ {reason} ({time})</blockquote>
+
+        '
+steam:
+    status0: Offline
+    status1: Online
+    status2: Busy
+    status3: Away
+    status4: Snooze
+    status5: Looking to Trade
+    status6: Looking to Play
+    pageTitle: 🎮 Steam
+    settingsText: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+        •. Configure Steam Account ID and API Key
+
+
+        <blockquote><tg-emoji emoji-id="5321486422731942644">🔑</tg-emoji> <b>API Key</b> ~ {apiKey}
+
+        <tg-emoji emoji-id="5886412370347036129">👤</tg-emoji> <b>Account Status</b> ~ {accountStatus}</blockquote>
+
+        '
+    currentGameInfo: '<tg-emoji emoji-id="5348214678524805365">🎮</tg-emoji> You are playing <b>{gameTitle}</b>
+
+        <blockquote>•. {description}</blockquote>
+
+        '
+    currentGameNone: <tg-emoji emoji-id="5458779239941681169">😔</tg-emoji> You are not playing anything right now.
+    accountInfo: '<tg-emoji emoji-id="4956506857901392912">🚗</tg-emoji> <b>My Steam Account:</b>
+
+
+        <blockquote>•. Name ~ <b>{personaName}</b></blockquote>
+
+        <blockquote>•. Level ~ <b>{level}</b></blockquote>
+
+        <blockquote>•. Status ~ <b>{playerStatus}</b></blockquote>
+
+        <blockquote>•. Created ~ <b>{createDate}</b></blockquote>
+
+
+        <tg-emoji emoji-id="5348214678524805365">🎮</tg-emoji> <b>Recently Played:</b>
+
+        {recentGames}
+
+        '
+nowPlaying:
+    info: <blockquote><tg-emoji emoji-id="5253640168681804236">🌟</tg-emoji> Currently playing <b>{game}</b></blockquote>
+    info2: <blockquote><tg-emoji emoji-id="5253640168681804236">🌟</tg-emoji> Currently playing <b>{game}</b></blockquote>
+    inlineText: '<tg-emoji emoji-id="5873146865637133757">🎤</tg-emoji> <b>Now Playing</b>
+
+
+        <blockquote><tg-emoji emoji-id="5891249688933305846">🎵</tg-emoji> {title}
+
+        <tg-emoji emoji-id="5879770735999717115">👤</tg-emoji> {artist}</blockquote>
+
+        '
+    accountNotConnected: '<tg-emoji emoji-id="5879813604068298387">❗️</tg-emoji> <b>Account not connected!</b>
+
+
+        <blockquote>How to link it? Go to Settings &gt; 🔧 My Settings &gt; 🎧 "Now Playing" &gt; Link Account &gt; Enter your Last.fm username. </blockquote>
+
+        <blockquote expandable><b>How to link music services?
+
+        On Android/iOS:</b>
+
+        1. Play any song in your service
+
+        2. Open the <b>Last.fm</b> app
+
+        3. Tap your avatar in the main menu
+
+        4. Toggle the switch next to your music service to green
+
+        5. Voila, all set!
+
+        <b>On Windows/Linux/MacOS:</b>
+
+        1. Install the extension for <b>Chrome/Firefox</b> called <b>Web Scrobbler</b>
+
+        2. Go to extension settings
+
+        3. Open the <b>Accounts</b> tab and log in with your <b>Last.fm</b> account
+
+        4. Voila, all set!</blockquote>
+
+        '
+    nothingPlaying: <tg-emoji emoji-id="5458779239941681169">😔</tg-emoji> Nothing is playing right now
+    accountNotConnectedInlineTitle: MUSIC > Last.fm account not linked!
+    clickForDetails: Click for details
+    generatingBanner: Generating banner...
+    whoAmI: <blockquote><tg-emoji emoji-id="5465188915990255885">🌟</tg-emoji> Currently listening to <b>{title}</b> - <b>{artist}</b></blockquote>
+    whoAreYou: <blockquote><tg-emoji emoji-id="5465188915990255885">🌟</tg-emoji> Currently listening to <b>{title}</b> - <b>{artist}</b></blockquote>
+    accountNotLinked: Not linked ❌
+    accountLinked: Linked ✅ (<tg-spoiler>{accountName}</tg-spoiler>)
+    enterNewNickname: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5886412370347036129">👤</tg-emoji> Enter your Last.fm username</blockquote>
+
+        '
+inline:
+    errorTitle: An error occurred :(
+    errorDesc: Click to view Error ID
+    errorText: "<tg-emoji emoji-id='5253959125838090076'>\U0001F441</tg-emoji> Your Error ID ~ <b>{errorId}</b>. \n<blockquote>Please report it in <b>{supportChatUsername}</b></blockquote>\"\n"
+    steamNotConnectedTitle: Steam account not linked!
+    steamConnectInstruction: '<tg-emoji emoji-id="5879813604068298387">❗️</tg-emoji> <b>SteamAPI Account ID not configured</b>
+
+
+        <blockquote>How to set it up? Go to Settings &gt; 🔧 My Settings &gt; 🎮 Steam &gt; Link Account &gt; Enter your Steam Account ID.</blockquote>
+
+        <blockquote expandable><b>How to find it?</b>
+
+        1. Open Steam on PC.
+
+        2. Click on your profile name/wallet in the top right.
+
+        3. Select "Account details: *your login*".
+
+        4. Your Steam ID will be listed under "User Account" at the top.
+
+        </blockquote>
+
+        '
+    steamApiKeyLimitTitle: Daily free Steam API limit reached. ({steamRequests} / {totalFreeSteamRequests})
+    pressToSendLastSteamCachedData: Click to send last cached data
+    cachedDataDesc: <blockquote><tg-emoji emoji-id="5116275208906343429">‼️</tg-emoji> Daily free limit reached <tg-spoiler>({steamRequests} / {totalFreeSteamRequests})</tg-spoiler>, sending cached data instead. Set your API key in settings to remove this limit</blockquote>
+    pressToGetSteamInfo: STEAM ⟩ Steam Account
+    pressToGetSteamInfoDesc: (if connected and public)
+    pressToGetNPData: MUSIC ⟩ Current Track Card
+    pressToGetNPDataDesc: (if enabled and account linked)
+    pressToGetCurrentSteamGame: STEAM ⟩ Current Game Card
+    pressToGetCurrentSteamGameDesc: (if running and account linked)
+themes:
+    privateThemeSettings: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote>🎨 Select the theme the bot will use to display commands <tg-spoiler>(exception ~ <a href=''https://t.me/your_support_chat/22''>system messages</a>)</tg-spoiler>.<blockquote>
+
+        '
+    customThemeButton: 🎨 Themes
+    setThemeButton: 🎨 Set theme
+    infoAboutTheme: '🎨 Theme <b>{name}</b> by <b>{user}</b>
+
+        ╰ <b>Last updated</b> ~ <i>{lastUpdate}</i>
+
+
+        <blockquote><b>Description</b> ~ {description}</blockquote>
+
+        '
+    yourLang: 🏳️ Custom
+    usersThemes: 🎨 User Themes
+    addedToList: <tg-emoji emoji-id='5825794181183836432'>✔️</tg-emoji> Your theme was added to the theme list.
+    hasntKey: ❌ The theme is missing the key {key}.
+    isSet: ✅ Theme applied.
+    addToList: ➕ Add to theme list
+settings:
+    privateSettingsButton: 🔧 My Settings
+    privateSettingsText1: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5879585266426973039">🌐</tg-emoji> <b>Language</b> ~ Changes the language used by the bot for all text <tg-spoiler>(except system messages)</tg-spoiler>.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5891169510483823323">💬</tg-emoji> <b>News</b> ~ Bot news updates broadcast.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5778575233422200567">👤</tg-emoji> <b>RP Commands</b> ~ Allow roleplay commands directed at you.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5890997763331591703">🔊</tg-emoji> <b>Notifications</b> ~ Receive notifications about transactions and events.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5875019892284985369">➕</tg-emoji> <b>Compact Mode</b> ~ Reduces the size of pop-up messages.</blockquote>
+
+        '
+    privateSettingsText2: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="6007938409857815902">🎧</tg-emoji> <b>Now Playing</b> ~ Settings for the "Now Playing" feature</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5348214678524805365">🎮</tg-emoji> <b>Steam</b> ~ Configure Steam Account ID and API key</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5908864771448376860">🗣</tg-emoji> <b>Voice Transcription (user)</b> ~ Whether the Bot will respond to your voice messages (chat settings take priority).</blockquote>
+
+        '
+    chatSettingsButton: 💬 Chat Settings
+    chatSettingsText1: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5879585266426973039">🌐</tg-emoji> <b>Language</b> ~ Changes the language used by the bot for System Messages.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5877396173135811032">⌨</tg-emoji> <b>Command Settings</b> ~ Manage command status.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5891169510483823323">💬</tg-emoji> <b>News</b> ~ Bot news broadcast.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5908864771448376860">🗣</tg-emoji> <b>Voice Transcription</b> ~ Whether the Bot will respond to voice messages.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5778423822940114949">🛡</tg-emoji> <b>Antispam</b> ~ Whether antispam protection is active.</blockquote>
+
+        '
+    chatSettingsText2: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5906995262378741881">🙋</tg-emoji> <b>Welcome Text</b> ~ Greeting text sent when new members join the chat.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5877341274863832725">🚪</tg-emoji> <b>Farewell Text</b> ~ Message displayed when members leave the chat.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5775887550262546277">❗️</tg-emoji> <b>Warn Limit</b> ~ Number of warnings before a user is automatically banned.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5931415565955503486">🤖</tg-emoji> <b>BLD</b> ~ Automatically punish users for posting links to bots in messages.</blockquote>
+
+        <blockquote><tg-emoji emoji-id="5469925779586443576">🛡</tg-emoji> <b>Captcha</b> ~ Verification challenge for users joining the chat.</blockquote>
+
+        '
+    chatSettingsText3: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5372849966689566579">✈️</tg-emoji> <b>System Messages</b> ~ Configure messages that can appear without user triggers.</blockquote>
+
+        '
+    chatCommandsSettings: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5877396173135811032">⌨</tg-emoji> Choose which commands are enabled or disabled.</blockquote>
+
+        '
+    chatLangSettings: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5879585266426973039">🌐</tg-emoji> Select the language for system messages.</blockquote>
+
+        '
+    noWelcomeText: No welcome message is configured.
+    noFarewellText: No farewell message is configured.
+    changeWelcomeText: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5906995262378741881">🙋</tg-emoji> <b>Welcome Text</b> ~ Greeting text sent when new members join the chat.</blockquote>
+
+        '
+    enterNewWelcomeText: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><b>Enter a new value.</b>
+
+        You can use placeholders and formatting, including premium emojis</blockquote>
+
+        <blockquote><b>Available placeholders</b>
+
+        <code>{{userName}}</code> ~ user''s name (no link)
+
+        <code>{{userLink}}</code> ~ user''s name (with link)
+
+        <code>{{chatTitle}}</code> ~ chat title
+
+        <code>{{time}}</code> ~ current time</blockquote>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    changeFarewellText: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5877341274863832725">🚪</tg-emoji> <b>Farewell Text</b> ~ Message displayed when members leave the chat.</blockquote>
+
+        '
+    enterNewFarewellText: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><b>Enter a new value.</b>
+
+        You can use placeholders and formatting, including premium emojis</blockquote>
+
+        <blockquote><b>Available placeholders</b>
+
+        <code>{{userName}}</code> ~ user''s name (no link)
+
+        <code>{{userLink}}</code> ~ user''s name (with link)
+
+        <code>{{chatTitle}}</code> ~ chat title
+
+        <code>{{time}}</code> ~ current time</blockquote>
+
+        <hr/>
+
+        <p>{backButton}</p>
+
+        '
+    newWelcomeText: '<b><tg-emoji emoji-id=''5825794181183836432''>✔️</tg-emoji> New welcome message set.</b>
+
+        <blockquote expandable><code>{newText}</code></blockquote>
+
+        '
+    newFarewellText: '<b><tg-emoji emoji-id=''5825794181183836432''>✔️</tg-emoji> New farewell message set.</b>
+
+
+        <blockquote expandable><code>{newText}</code></blockquote>
+
+        '
+    welcomeTextIsReset: <tg-emoji emoji-id='5825794181183836432'>✔️</tg-emoji> Welcome messages disabled.
+    farewellTextIsReset: <tg-emoji emoji-id='5825794181183836432'>✔️</tg-emoji> Farewell messages disabled.
+    changeWarnLimit: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5775887550262546277">❗️</tg-emoji> <b>Warn Limit</b> ~ Max warnings before an automatic ban. Maximum value - {max}, minimum - {min}</blockquote>
+
+        <blockquote><b>Current value</b> ~ <code>{warnLimit}</code></blockquote>
+
+        '
+    enterNewWarnLimit: '<b><tg-emoji emoji-id=''5877260593903177342''>⚙</tg-emoji> Settings</b>
+
+
+        <blockquote>Enter a new value (as an integer)</blockquote>
+
+        '
+    warnLimitButton: ⚠️ Warn Limit
+    newWarnLimit: '<b><tg-emoji emoji-id=''5825794181183836432''>✔️</tg-emoji> New warn limit set.</b>
+
+
+        <blockquote><code>{newWarnLimit}</code></blockquote>
+
+        '
+    enterNewTopicId: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5197593250650680436">🪪</tg-emoji> Enter Topic ID</blockquote>
+
+        <tg-spoiler>(Example: https://t.me/username/1234 (1234 is ID) or send /thread in target topic)</tg-spoiler>
+
+        <p>{buttons}</p>
+
+        '
+    newTopicIdInvalid: <tg-emoji emoji-id="5447621198374511640">🤐</tg-emoji> You entered an <b>invalid Topic ID</b>, check spelling and try again.
+    sendToTopic: <tg-emoji emoji-id="5291913773307667021">📱</tg-emoji> Send to Topic
+    changeTopicId: <tg-emoji emoji-id="5291913773307667021">📱</tg-emoji> Change Topic ID
+    currentTextValue: '<b>Current text</b>
+
+        <blockquote><code>{currentValue}</code></blockquote>
+
+        '
+    topicIdValue: <blockquote><tg-emoji emoji-id="5197593250650680436">🪪</tg-emoji> Topic ID ~ {topicId}</blockquote>
+    newTopicIdValid: <b><tg-emoji emoji-id="5825794181183836432">✔️</tg-emoji></b><b> Topic ID set, messages will now be sent to {topicId}.</b>
+    removeTopicId: Send to Main Chat
+    systemMessagesButton: <tg-emoji emoji-id="5877332341331857066">📁</tg-emoji> System Messages
+    systemMessagesSettingsText: '<b><tg-emoji emoji-id="5877260593903177342">⚙</tg-emoji></b><b> Settings</b>
+
+
+        <blockquote><tg-emoji emoji-id="5372849966689566579">✈️</tg-emoji> <b>System Messages</b> ~ Messages that appear without user actions.</blockquote>
+
+        '
+    error: <tg-emoji emoji-id="5350477112677515642">⚠️</tg-emoji> This option is currently unavailable.
+    menu: '<p>⚙️ <b>Settings</b></p>
+
+        <blockquote>Set up the bot just the way you like it!</blockquote>
+
+        {buttons}
+
+        {closeButton}
+
+        '
+    closeButton: 🗑 Close
+    backButton: ◀️ Back
+    text: '<p>⚙️ <b>Settings</b></p>
+
+        <blockquote>Choose what you want to configure.</blockquote>
+
+        {buttons}
+
+        <hr/>
+
+        {backButton}
+
+        '
+    steam:
+        text: '<p>⚙️ <b>Settings &gt; Steam</b></p>
+
+            {notice}
+
+            <blockquote>Link Steam to show your current game on your profile. An API key removes daily request limits.
+
+            <p>🔑 API key: {apiKey}</p>
+
+            <p>🎮 Account: {accountStatus}</p></blockquote>
+
+            {buttons}
+
+            '
+    privateSettings:
+        button: 🛠 Personal settings
+        notifications: 🔔 Notifications
+        compact: ➡️ Compact mode
+        music: 🎧 Now playing
+        steam: 🎮 Steam
+        medals: 🎖 Medals
+        news: 📰 News
+        rp: 🎭 Roleplay commands
+        speechToText: 🎤 Voice transcription
+        lang:
+            button: 🅰 Language
+            text: '<p>⚙️ <b>Settings &gt; Language</b></p>
+
+                <blockquote>Choose the language used by the bot for its messages.</blockquote>
+
+                {buttons}
+
+                <hr/>
+
+                {backButton}
+
+                '
+    chatSettings:
+        button: 💬 Chat settings
+        lang:
+            button: 🅰 Chat language
+            text: '<p>⚙️ <b>Settings &gt; Chat language</b></p>
+
+                <blockquote>🌐 Choose the language used for system messages in this chat.</blockquote>
+
+                {buttons}
+
+                '
+        commands:
+            button: 📄 Commands
+            text: '<p>⚙️ <b>Settings &gt; Commands</b></p>
+
+                <blockquote>⌨️ Choose which commands are enabled in this chat.</blockquote>
+
+                {buttons}
+
+                '
+        speechToText: 🎤 Voice transcription
+        news: 📰 News
+        antispam: 🛡 Antispam
+        welcome: 👋 Welcome message
+        farewell: 🚪 Farewell message
+        botLinkDetector: 🤖 Bot-link protection
+        captcha: 🛡 Captcha
+        warnLimit: ❗ Warn limit
+        systemMessages: ✈️ System messages
+        welcomeScreen:
+            text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Settings &gt; Welcome message</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5994750571041525522">👋</tg-emoji> Set the greeting for new members and where it should be sent.</p></blockquote>
+
+                {topicInfo}
+
+                <p>{buttons}</p>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        farewellScreen:
+            text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Settings &gt; Farewell message</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5877341274863832725">🚪</tg-emoji> Set the message for members who leave the chat.</p></blockquote>
+
+                {topicInfo}
+
+                <p>{buttons}</p>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        warnLimitScreen:
+            text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Settings &gt; Warn limit</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5775887550262546277">❗️</tg-emoji> Current limit: <b>{warnLimit}</b>
+
+                Range: {min}–{max}. A user is banned after reaching the limit.</p></blockquote>
+
+                <p>{buttons}</p>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        botLinkDetectorScreen:
+            text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Settings &gt; Bot-link protection</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5994544674604322765">🤖</tg-emoji> Protection: <b>{botLinksDetectorStatus}</b>
+
+                Action: <b>{botLinksDetectorAction}</b>
+
+                Duration: <b>{botLinksDetectorTime}</b></p></blockquote>
+
+                <p>{buttons}</p>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        botLinkDetectorActions:
+            text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Settings &gt; Protection action</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5870734657384877785">✋</tg-emoji> Choose the punishment for posting a bot link.</p></blockquote>
+
+                <p>{buttons}</p>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        captchaScreen:
+            text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Settings &gt; Captcha</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5931409969613116639">🛡</tg-emoji> Verify new members when they join the chat.</p></blockquote>
+
+                {topicInfo}
+
+                <p>{buttons}</p>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        systemMessagesScreen:
+            text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Settings &gt; System messages</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5372849966689566579">✈️</tg-emoji> Choose a topic for system messages.</p></blockquote>
+
+                {topicInfo}
+
+                <p>{buttons}</p>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        ayugram:
+            button: <tg-emoji emoji-id="5931415565955503486">🤖</tg-emoji> Ayugram
+            deleteDeletedReplies: 🗑 Delete replies to deleted messages
+            screen:
+                text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Settings &gt; Ayugram</b></p>
+
+                    <blockquote><p><tg-emoji emoji-id="5931415565955503486">🤖</tg-emoji> Configure Ayugram-related features.</p></blockquote>
+
+                    <p>{buttons}</p>
+
+                    <hr/>
+
+                    <p>{backButton}</p>
+
+                    '
+        rpCommands:
+            button: <tg-emoji emoji-id="5891093751555694829">🎭</tg-emoji> РП-команды
+            addButton: ➕ Добавить команду
+            deleteButton: 🗑 Удалить команду
+            clearAllButton: 🧹 Удалить все команды
+            screen:
+                text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; РП-команды</b></p>
+
+                    <blockquote><p><tg-emoji emoji-id="5891093751555694829">🎭</tg-emoji> Создано кастомных команд: <b>{count}</b></p>
+
+                    <p>Также можно создать командой в чате: <code>+рпк команда | эмодзи | действие</code></p></blockquote>
+
+                    <p>{buttons}</p>
+
+                    <hr/>
+
+                    <p>{backButton}</p>
+
+                    '
+            detail:
+                text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; РП-команды &gt; {command}</b></p>
+
+                    <blockquote><p><b>Вызов:</b> <code>{command}</code></p>
+
+                    <p><b>Эмодзи:</b> {emoji}</p>
+
+                    <p><b>Текст:</b> {action}</p>
+
+                    <p><b>Пример:</b> {emoji} | Юзер1 {action} Юзер2</p></blockquote>
+
+                    <p>{buttons}</p>
+
+                    <hr/>
+
+                    <p>{backButton}</p>
+
+                    '
+            enterNew: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; РП-команды</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5879841310902324730">✏️</tg-emoji> Введите новую РП-команду в формате:</p>
+
+                <p><code>команда | эмодзи | текст между юзер 1 и юзер 2</code></p>
+
+                <p><tg-spoiler>Пример: кусь | 🦷 | сделал кусь за ушко</tg-spoiler></p></blockquote>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+            enterEdit: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; РП-команды</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5879841310902324730">✏️</tg-emoji> Введите новый текст действия или <code>эмодзи | текст</code> (или <code>новое_имя | эмодзи | текст</code>):</p></blockquote>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+            formatError: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; РП-команды</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5872829476143894491">🚫</tg-emoji> Неверный формат. Используйте: <code>команда | эмодзи | текст действия</code></p></blockquote>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        wordFilter:
+            button: <tg-emoji emoji-id="5872829476143894491">🤬</tg-emoji> Фильтр слов
+            addButton: ➕ Добавить слова
+            listButton: 📋 Список слов
+            clearAllButton: 🧹 Очистить все слова
+            screen:
+                text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Фильтр запрещённых слов</b></p>
+
+                    <blockquote><p>Фильтр: <b>{status}</b></p>
+
+                    <p>Слов в базе: <b>{count}</b></p>
+
+                    <p>Наказание: <b>{action}</b> ({duration})</p></blockquote>
+
+                    <p>{buttons}</p>
+
+                    <hr/>
+
+                    <p>{backButton}</p>
+
+                    '
+            list:
+                text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Список запрещённых слов ({count})</b></p>
+
+                    <blockquote><p>Нажмите на слово, чтобы удалить его из фильтра.</p></blockquote>
+
+                    <p>{buttons}</p>
+
+                    <hr/>
+
+                    <p>{backButton}</p>
+
+                    '
+            enterWords: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Фильтр слов</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5879841310902324730">✏️</tg-emoji> Введите одно или несколько запрещённых слов (через запятую или с новой строки):</p></blockquote>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        notes:
+            button: <tg-emoji emoji-id="5877301185639091664">📌</tg-emoji> Быстрые заметки
+            addButton: ➕ Добавить заметку
+            deleteButton: 🗑 Удалить заметку
+            clearAllButton: 🧹 Удалить все заметки
+            screen:
+                text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Быстрые заметки</b></p>
+
+                    <blockquote><p><tg-emoji emoji-id="5877301185639091664">📌</tg-emoji> Всего заметок: <b>{count}</b></p>
+
+                    <p>Вызов в чате: <code>#имя</code> или <code>!имя</code>. Создание в чате: <code>+заметка имя текст</code> (или ответом на сообщение).</p></blockquote>
+
+                    <p>{buttons}</p>
+
+                    <hr/>
+
+                    <p>{backButton}</p>
+
+                    '
+            detail:
+                text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Заметка #{name}</b></p>
+
+                    <blockquote>{content}</blockquote>
+
+                    <p>{buttons}</p>
+
+                    <hr/>
+
+                    <p>{backButton}</p>
+
+                    '
+            enterNew: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Быстрые заметки</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5879841310902324730">✏️</tg-emoji> Введите название и текст заметки в формате:</p>
+
+                <p><code>название | текст заметки</code></p></blockquote>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+            enterEdit: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Быстрые заметки</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5879841310902324730">✏️</tg-emoji> Введите новое содержимое заметки (поддерживается HTML и премиум-эмодзи):</p></blockquote>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+            formatError: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Быстрые заметки</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5872829476143894491">🚫</tg-emoji> Неверный формат. Используйте: <code>название | текст заметки</code></p></blockquote>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+        antispamScreen:
+            botAntispam: <tg-emoji emoji-id="5778423822940114949">🛡</tg-emoji> Антиспам бота
+            casAntispam: <tg-emoji emoji-id="5931409969613116639">🌐</tg-emoji> Антиспам CAS
+            text: '<p><tg-emoji emoji-id="5409117246062625941">⚙️</tg-emoji> <b>Настройки &gt; Антиспам</b></p>
+
+                <blockquote><p><tg-emoji emoji-id="5778423822940114949">🛡</tg-emoji> <b>Антиспам бота</b> — база спамеров и нарушителей Гарди.</p>
+
+                <p><tg-emoji emoji-id="5931409969613116639">🌐</tg-emoji> <b>CAS (Combot Anti-Spam)</b> — глобальная база спамеров Telegram.</p></blockquote>
+
+                <p>{buttons}</p>
+
+                <hr/>
+
+                <p>{backButton}</p>
+
+                '
+    medals:
+        fontPreview: 'Preview: {preview}'
+        translitFont: 🔁 Transliterate Cyrillic to Latin
+switches:
+    rp: 🎭 RP Commands
+    notifications: 🔔 Notifications
+    compactMode: 🔽 Compact Mode
+    antispam: 🛡️ Antispam
+    whoAreYou: ❓ Who Are You
+    whoAmI: ❔ Who Am I
+    report: 📢 Reports
+    news: 📰 News
+    ad: 🔱 Ads
+    quotes: ©️ Disable Quotes
+    mute: 🔇 Mute
+    ban: 🚫 Ban
+    kick: 👢 Kick
+    warn: ⚠️ Warn
+    speechToText: 🎶 Voice Transcription
+    adminList: 📃 Admin List
+    muteList: 📃 Mute List
+    banList: 📃 Ban List
+    cookiesFarm: 🍪 Cookie Farming
+    cookiesTop: 🍪 Cookie Leaderboard
+    boost: 🚀 Boost
+    diamondsTop: 💎 Diamond Leaderboard
+    nameChange: 🪪 Name Change
+    steamInfo: 🎮 Steam
+    nowPlaying: 🎧 "Now Playing"
+    bag: 💰 Bag
+    shop: 🛒 Shop
+    htmlTags: 🎨 Formatting
+    showOnInfo: Show in Info
+general:
+    start: '<tg-emoji emoji-id="5906995262378741881">🙋</tg-emoji> <b>Welcome, {name}!</b>
+
+
+        <blockquote><tg-emoji emoji-id="5778423822940114949">🛡</tg-emoji> We have our own antispam system. To check if you are listed, send - <code>My Spam</code>.
+
+        </blockquote><blockquote><tg-emoji emoji-id="5879585266426973039">🌐</tg-emoji> You can also change the language in settings.</blockquote>
+
+        <blockquote>╭ <a href="http://t.me/your_support_chat">All commands and descriptions</a>
+
+        ├ <a href="http://t.me/your_support_chat">Bot Support Chat</a>
+
+        ╰ <a href="http://t.me/your_news_channel">News Channel</a></blockquote>
+
+        '
+    help: '<blockquote><tg-emoji emoji-id="5873121512445187130">❓</tg-emoji> <b>Need help?</b></blockquote>
+
+        <blockquote>• <a href="https://t.me/your_support_chat">Command overview</a>
+
+        • <a href="https://t.me/your_support_chat">Ask a question</a></blockquote>
+
+        '
+    adminConfig: <blockquote>{name}</blockquote>
+    recognizeSpeech: <tg-emoji emoji-id='5908864771448376860'>🗣</tg-emoji> One second...
+    recognizeError: <tg-emoji emoji-id='5908864771448376860'>🗣</tg-emoji> Seems like there's nothing here (might be an error, try sending again).
+transfer:
+    success: <p><tg-emoji emoji-id="5429501538806548545"></tg-emoji>  You transferred {currencyText} to {name}</p>
+    notify: <p><tg-emoji emoji-id="5429501538806548545"></tg-emoji> You received {currencyText}</p>
+    notEnough: <p><tg-emoji emoji-id="5429651948561254744"></tg-emoji> You don't have enough {currency} to transfer that amount</p>
+    suspiciousWarning: '<tg-emoji emoji-id="5449384252384751019">😈</tg-emoji> <b>Suspiciously frequent or large cookie transfers detected between you two!</b>
+
+        <blockquote>Transfers between you are now blocked and a review request has been sent.
+
+        On subsequent attempts, nobody will receive cookies and <b>50% of the amount</b> will be deducted from the sender (even into negative balance).</blockquote>'
+    blockedPenalty: '<tg-emoji emoji-id="5449384252384751019">😈</tg-emoji> <b>Cookie transfers between you two are blocked!</b>
+
+        <blockquote>Nobody received cookies, and <b>{penalty}</b> 🍪 was deducted from the sender (balance can go negative).
+
+        A review request has been sent — if an admin confirms these are not alt accounts, transfers will be unlocked and all lost cookies will be refunded.</blockquote>'
+rp:
+    addUsage: '<tg-emoji emoji-id="5891093751555694829">🎭</tg-emoji> <b>Создание РП-команды:</b>
+
+        <blockquote><code>+рпк команда | эмодзи | действие</code>
+
+        Пример: <code>+рпк кусь | 🦷 | сделал кусь за ухо</code></blockquote>'
+    delUsage: '<tg-emoji emoji-id="5891093751555694829">🎭</tg-emoji> Укажите название команды: <code>-рпк название</code>'
+    added: <tg-emoji emoji-id="5350572310627632617">✅</tg-emoji> РП-команда <code>{command}</code> ({emoji} | {action}) сохранена!
+    deleted: <tg-emoji emoji-id="5350572310627632617">✅</tg-emoji> РП-команда <code>{command}</code> удалена.
+    notFound: <tg-emoji emoji-id="5872829476143894491">🚫</tg-emoji> Кастомная РП-команда <code>{command}</code> не найдена.
+    targetDisabled: <tg-emoji emoji-id="5872829476143894491">🚫</tg-emoji> {name} запретил(-а) использовать РП-команды в свою сторону.
+    listText: '<p><tg-emoji emoji-id="5891093751555694829">🎭</tg-emoji> <b>Список РП-команд</b></p>
+
+        <details><summary><b>Встроенные команды</b></summary><blockquote>{builtin}</blockquote></details>
+
+        <p><b>Кастомные команды чата:</b></p>
+
+        <blockquote>{custom}</blockquote>
+
+        '
+notes:
+    addUsage: '<tg-emoji emoji-id="5877301185639091664">📌</tg-emoji> <b>Создание быстрой заметки:</b>
+
+        <blockquote>Ответьте на сообщение: <code>+заметка имя</code>
+
+        Или напишите: <code>+заметка имя текст заметки</code>
+
+        Вызов: <code>#имя</code> или <code>!имя</code></blockquote>'
+    delUsage: '<tg-emoji emoji-id="5877301185639091664">📌</tg-emoji> Укажите имя заметки: <code>-заметка имя</code>'
+    added: <tg-emoji emoji-id="5350572310627632617">✅</tg-emoji> Заметка <code>#{name}</code> сохранена!
+    deleted: <tg-emoji emoji-id="5350572310627632617">✅</tg-emoji> Заметка <code>#{name}</code> удалена.
+    notFound: <tg-emoji emoji-id="5872829476143894491">🚫</tg-emoji> Заметка <code>#{name}</code> не найдена.
+    empty: <blockquote><tg-emoji emoji-id="5877301185639091664">📌</tg-emoji> В этом чате пока нет заметок.</blockquote>
+    listText: '<p><tg-emoji emoji-id="5877301185639091664">📌</tg-emoji> <b>Быстрые заметки чата:</b></p>
+
+        <blockquote>{notes}</blockquote>
+
+        '
+wordFilter:
+    addUsage: '<tg-emoji emoji-id="5872829476143894491">🤬</tg-emoji> Укажите слова: <code>+слово слово1, слово2</code>'
+    delUsage: '<tg-emoji emoji-id="5872829476143894491">🤬</tg-emoji> Укажите слово: <code>-слово слово</code>'
+    added: '<tg-emoji emoji-id="5350572310627632617">✅</tg-emoji> Добавлено в фильтр слов: <code>{words}</code>'
+    deleted: <tg-emoji emoji-id="5350572310627632617">✅</tg-emoji> Слово <code>{word}</code> удалено из фильтра.
+    notFound: <tg-emoji emoji-id="5872829476143894491">🚫</tg-emoji> Слово <code>{word}</code> не найдено в фильтре.
+    reason: Запрещённое слово в сообщении
